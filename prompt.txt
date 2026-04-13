@@ -1,0 +1,20 @@
+Generate a landing page for my Saas application which the best activities for visiting to do in Senegal.
+
+Features:
+- Be able to browse activities publish by organizator
+- Be able to comment/like post by organizator
+- Be able to sign as an organizator
+- Be able to post as an organizator
+- Be able to edit/delete a post
+- Be able to suscribe to a activitie and pay using card payment
+
+
+Technical:
+- Use html/css/javascript stack
+- Use localstorage as database
+
+
+UI
+- clean, minimal and simple like booking.com
+
+
